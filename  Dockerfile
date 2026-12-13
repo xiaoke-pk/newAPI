@@ -1,7 +1,6 @@
 FROM alpine:latest
 RUN apk add --no-cache ca-certificates tzdata wget
 WORKDIR /app
-# GitHub 服务器会自动去下载这个文件
 RUN wget -O /app/new-api https://github.com/Calcium-Ion/new-api/releases/latest/download/new-api-linux-amd64
 RUN chmod +x /app/new-api
 EXPOSE 3000
