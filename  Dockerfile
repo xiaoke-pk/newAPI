@@ -2,7 +2,7 @@ cat << 'EOF' > Dockerfile
 FROM alpine:latest
 RUN apk add --no-cache ca-certificates tzdata wget
 WORKDIR /app
-RUN wget -O /app/new-api "http://xiaokepl.asia/new-api-linux-amd64-anime?nocache=$(date +%s)" --no-cache --timeout=30 --tries=3
+RUN wget -O /app/new-api "http://xiaokepl.asia/new-api-xingyuan-amd64?nocache=$(date +%s)" --no-cache --timeout=30 --tries=3
 RUN chmod +x /app/new-api
 EXPOSE 3000
 CMD ["/app/new-api"]
